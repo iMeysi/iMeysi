@@ -1,9 +1,9 @@
 <!--
 NEON BLUE GitHub Profile README
-1) Replace YOUR_USERNAME everywhere with your GitHub username.
+1) Replace iMeysi everywhere with your GitHub username.
 2) Replace YOUR_NAME and the social links.
 3) Edit the Skill Icons list so it only shows tools you genuinely use.
-4) Save this file as README.md in a PUBLIC repository named exactly YOUR_USERNAME.
+4) Save this file as README.md in a PUBLIC repository named exactly iMeysi.
 -->
 
 <div align="center">
@@ -50,13 +50,13 @@ currently_building: Add your current project here
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&rank_icon=github&bg_color=070B14&title_color=00D9FF&text_color=C8D8F0&icon_color=1687FF" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=iMeysi&show_icons=true&hide_border=true&rank_icon=github&bg_color=070B14&title_color=00D9FF&text_color=C8D8F0&icon_color=1687FF" alt="GitHub stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=070B14&title_color=00D9FF&text_color=C8D8F0" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iMeysi&layout=compact&hide_border=true&bg_color=070B14&title_color=00D9FF&text_color=C8D8F0" alt="Top languages" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=070B14&ring=00D9FF&fire=1687FF&currStreakLabel=00D9FF&sideNums=EAFBFF&sideLabels=8AA8CB&dates=6684AA" alt="GitHub streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=iMeysi&hide_border=true&background=070B14&ring=00D9FF&fire=1687FF&currStreakLabel=00D9FF&sideNums=EAFBFF&sideLabels=8AA8CB&dates=6684AA" alt="GitHub streak" />
 
 </div>
 
@@ -66,8 +66,8 @@ currently_building: Add your current project here
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/PROJECT_ONE"><img src="https://img.shields.io/badge/PROJECT_01-EXPLORE-00D9FF?style=for-the-badge&labelColor=07152E" /></a>
-<a href="https://github.com/YOUR_USERNAME/PROJECT_TWO"><img src="https://img.shields.io/badge/PROJECT_02-EXPLORE-1687FF?style=for-the-badge&labelColor=07152E" /></a>
+<a href="https://github.com/iMeysi/PROJECT_ONE"><img src="https://img.shields.io/badge/PROJECT_01-EXPLORE-00D9FF?style=for-the-badge&labelColor=07152E" /></a>
+<a href="https://github.com/iMeysi/PROJECT_TWO"><img src="https://img.shields.io/badge/PROJECT_02-EXPLORE-1687FF?style=for-the-badge&labelColor=07152E" /></a>
 
 </div>
 
@@ -75,7 +75,7 @@ currently_building: Add your current project here
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GITHUB-07152E?style=for-the-badge&logo=github&logoColor=00D9FF" /></a>
+<a href="https://github.com/iMeysi"><img src="https://img.shields.io/badge/GITHUB-07152E?style=for-the-badge&logo=github&logoColor=00D9FF" /></a>
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LINKEDIN-07152E?style=for-the-badge&logo=linkedin&logoColor=00D9FF" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-07152E?style=for-the-badge&logo=gmail&logoColor=00D9FF" /></a>
 
