@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**iMeysi/iMeysi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm YOUR NAME 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Developer | Linux Enthusiast | Automation
+
+Building tools, exploring technology
+and creating useful projects.
+
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+- 🔭 Working on interesting projects
+- 🌱 Learning new technologies
+- 💻 Interested in Linux and Automation
+- ⚡ Always learning something new
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,linux,bash,git,docker,vscode" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark" />
+</p>
+
+## 🌐 Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- Email: YOUR_EMAIL
+
