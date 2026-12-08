@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm iMeysi 👋
 
 ### Developer | Linux Enthusiast | Automation
 
@@ -37,6 +37,6 @@ and creating useful projects.
 
 ## 🌐 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- Email: YOUR_EMAIL
+- GitHub: https://github.com/iMeysi
+
 
