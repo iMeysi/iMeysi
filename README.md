@@ -1,86 +1,64 @@
-<!--
-BLACK & GOLD GitHub Profile README
-1) Replace iMeysi everywhere with your GitHub username.
-2) Replace YOUR_NAME and the social links.
-3) Edit the Skill Icons list so it only shows tools you genuinely use.
-4) Save this file as README.md in a PUBLIC repository named exactly iMeysi.
--->
-
+<!-- ================= هدر متحرک (بنر بالا) ================= -->
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:6E5314,100:FFD700&height=190&section=header&text=iMeysi&fontSize=46&fontColor=FFF8DC&fontAlignY=36&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=59&descColor=E7D69A" />
-
-<a href="https://github.com/iMeysi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FFD700&center=true&vCenter=true&width=650&lines=Building+ideas+into+real+projects;Exploring+code%2C+systems+and+automation;Learning+something+new+every+day" alt="Typing intro" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FFD700?style=for-the-badge&labelColor=080808" />
-<img src="https://img.shields.io/badge/FOCUS-CREATIVE%20CODING-D4AF37?style=for-the-badge&labelColor=080808" />
-<img src="https://img.shields.io/badge/THEME-BLACK%20%26%20GOLD-FFD700?style=for-the-badge&labelColor=080808" />
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=YOUR_NAME&fontSize=70&fontColor=ffffff&animation=twinkling" alt="Header" />
 </div>
 
----
-
-## `01` / ABOUT ME
-
-```yaml
-name: iMeysi
-role: Developer , AI Engineer
-interests:
-  - Building useful things
-  - Technology & open source
-  - Automation and problem solving
-currently_learning: Add what you're learning here
-currently_building: Add your current project here
-```
-
-## `02` / CORE STACK & TOOLS
-
+<!-- ================= افکت تایپ متحرک ================= -->
 <div align="center">
-
-<!-- Edit the icon IDs to match your real skills. Full list: https://skillicons.dev -->
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,linux,bash,git,docker,vscode&theme=dark" />
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2C5364&width=435&lines=Deep+Learning+Researcher;Machine+Learning+Engineer;AI+Enthusiast;Mathematics+%26+Data+Science" alt="Typing SVG" />
+  </a>
 </div>
 
-## `03` / GITHUB SYSTEM STATUS
+<br>
 
+<!-- ================= نشان‌ها (Badges) با استایل سبز و طلایی ================= -->
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iMeysi&show_icons=true&hide_border=true&rank_icon=github&bg_color=080808&title_color=FFD700&text_color=E8DDBB&icon_color=D4AF37" alt="GitHub stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iMeysi&layout=compact&hide_border=true&bg_color=080808&title_color=FFD700&text_color=E8DDBB" alt="Top languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=iMeysi&hide_border=true&background=080808&ring=FFD700&fire=D4AF37&currStreakLabel=FFD700&sideNums=FFF8DC&sideLabels=B89B52&dates=8C7540" alt="GitHub streak" />
-
+  <a href="https://github.com/YOUR_USERNAME?tab=followers">
+    <img src="https://img.shields.io/badge/FOLLOWERS-65-1a4d2e?style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-1a4d2e?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME?tab=achievements">
+    <img src="https://img.shields.io/badge/ACHIEVEMENTS-1a4d2e?style=for-the-badge&logo=github&logoColor=white" alt="Achievements" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1a4d2e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </div>
 
-## `04` / FEATURED PROJECTS
-
-> Pin your best repositories on your GitHub profile so they appear as native project cards beside/under your profile README.
-
 <div align="center">
-
-<a href="https://github.com/iMeysi/PROJECT_ONE"><img src="https://img.shields.io/badge/PROJECT_01-EXPLORE-FFD700?style=for-the-badge&labelColor=080808" /></a>
-<a href="https://github.com/iMeysi/PROJECT_TWO"><img src="https://img.shields.io/badge/PROJECT_02-EXPLORE-D4AF37?style=for-the-badge&labelColor=080808" /></a>
-
+  <a href="YOUR_WEBSITE_URL">
+    <img src="https://img.shields.io/badge/WEBSITE-RESEARCH_STUDIO-e5c07b?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-e5c07b?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
+  </a>
 </div>
 
-## `05` / CONNECT
+<br><hr><br>
+
+<!-- ================= بخش درباره من (About me) ================= -->
+## About me
+
+I'm **YOUR_NAME**, a mathematics and data science researcher focused on deep learning, machine learning and applied AI. I develop and evaluate learning models, build research software, and share reproducible implementations and educational notebooks.
+
+- 🔬 **Research:** deep learning architectures, machine learning algorithms, optimization and model evaluation.
+- 🧠 **Applied AI:** model evaluation, computer vision, research software and data analysis.
+- 🌐 **Open science:** reproducible experiments, clear explanations, validation and transparent reporting.
+
+<br>
+
+## XVARNA · Research & Innovation
 
 <div align="center">
+  <!-- می‌توانید لوگوی خود را اینجا قرار دهید یا از یک ایموجی استفاده کنید -->
+  <h3>🦅</h3> 
+  <p><i>Research • Build • Share</i></p>
+</div>
 
-<a href="https://github.com/iMeysi"><img src="https://img.shields.io/badge/GITHUB-080808?style=for-the-badge&logo=github&logoColor=FFD700" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LINKEDIN-080808?style=for-the-badge&logo=linkedin&logoColor=FFD700" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-080808?style=for-the-badge&logo=gmail&logoColor=FFD700" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:6E5314,100:050505&height=100&section=footer" width="100%" />
-
+<!-- ================= فوتر متحرک ================= -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="Footer" />
 </div>
