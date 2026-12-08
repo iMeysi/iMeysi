@@ -10,7 +10,7 @@ NEON BLUE GitHub Profile README
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07152E,45:0758C9,100:00D9FF&height=190&section=header&text=YOUR%20NAME&fontSize=46&fontColor=EAFBFF&fontAlignY=36&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=59&descColor=BAEFFF" />
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/iMeysi">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+ideas+into+real+projects;Exploring+code%2C+systems+and+automation;Learning+something+new+every+day" alt="Typing intro" />
 </a>
 
@@ -27,8 +27,8 @@ NEON BLUE GitHub Profile README
 ## `01` / ABOUT ME
 
 ```yaml
-name: YOUR_NAME
-role: Developer
+name: iMeysi
+role: Developer , AI Engineer
 interests:
   - Building useful things
   - Technology & open source
