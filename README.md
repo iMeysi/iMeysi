@@ -8,7 +8,7 @@ BLACK & GOLD GitHub Profile README
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:6E5314,100:FFD700&height=190&section=header&text=YOUR%20NAME&fontSize=46&fontColor=FFF8DC&fontAlignY=36&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=59&descColor=E7D69A" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:6E5314,100:FFD700&height=190&section=header&text=iMeysi&fontSize=46&fontColor=FFF8DC&fontAlignY=36&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=59&descColor=E7D69A" />
 
 <a href="https://github.com/iMeysi">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FFD700&center=true&vCenter=true&width=650&lines=Building+ideas+into+real+projects;Exploring+code%2C+systems+and+automation;Learning+something+new+every+day" alt="Typing intro" />
